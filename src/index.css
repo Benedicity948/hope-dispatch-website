@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --color-hope-navy: #10254d;
+  --color-hope-ink: #1d2c47;
+  --color-hope-blue: #1768e8;
+  --color-hope-red: #df3b48;
+  --color-hope-green: #159b7a;
+  --color-hope-muted: #64728a;
+  --color-hope-canvas: #f7faff;
+  --font-sans: "DM Sans", "Segoe UI", sans-serif;
+  --font-display: "Manrope", "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background: #fff;
+  color: #1d2c47;
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #dceaff;
+  color: #10254d;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

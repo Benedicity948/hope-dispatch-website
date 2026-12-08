@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.vite/
+*.local
+/HOPE_Engineering_Implementation_Spec*.docx
+/WhatsApp Image *.jpeg
