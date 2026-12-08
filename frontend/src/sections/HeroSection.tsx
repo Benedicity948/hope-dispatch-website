@@ -9,32 +9,32 @@ export default function HeroSection() {
     >
       <Container className="grid items-center gap-9 pb-12 pt-12 sm:pt-16 lg:min-h-[590px] lg:grid-cols-[0.92fr_1.08fr] lg:gap-8 lg:pb-10 lg:pt-12">
         <div className="relative z-10">
-          <Eyebrow>Connecting care across Lagos</Eyebrow>
+          <Eyebrow>Designed for the Lagos pilot</Eyebrow>
           <h1 className="max-w-[620px] font-display text-[clamp(2.65rem,6.1vw,4.5rem)] font-bold leading-[1.07] tracking-[-0.06em] text-hope-navy">
             Care moves better{" "}
             <span className="text-hope-blue">when we move together.</span>
           </h1>
           <p className="mt-5 max-w-[500px] text-sm leading-7 text-hope-muted sm:text-base">
-            HOPE brings people requesting help, hospital teams, dispatch and ambulance
-            crews into one coordinated transfer journey.
+            HOPE is being developed to connect people seeking help, hospital teams,
+            dispatch and ambulance crews in one coordinated transfer journey.
           </p>
           <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4">
-            <ButtonLink href="#platform">Discover HOPE</ButtonLink>
+            <ButtonLink href="#platform">Explore the platform</ButtonLink>
             <a
               className="text-[13px] font-bold text-hope-navy transition hover:text-hope-blue"
               href="#workflow"
             >
-              See how it works
+              See the planned workflow
             </a>
           </div>
           <div className="mt-8 flex flex-wrap gap-x-5 gap-y-2.5 text-[10px] font-semibold text-slate-500 sm:text-[11px]">
             <span className="inline-flex items-center gap-2">
-              <span className="h-1.5 w-1.5 rounded-full bg-hope-green ring-4 ring-emerald-50" />
-              One connected journey
+              <span className="h-1.5 w-1.5 rounded-full bg-hope-blue ring-4 ring-blue-50" />
+              Designed for one connected journey
             </span>
             <span className="inline-flex items-center gap-2">
-              <span className="h-1.5 w-1.5 rounded-full bg-hope-green ring-4 ring-emerald-50" />
-              Every update accountable
+              <span className="h-1.5 w-1.5 rounded-full bg-hope-blue ring-4 ring-blue-50" />
+              Updates linked to staff accounts
             </span>
           </div>
         </div>
@@ -46,7 +46,7 @@ export default function HeroSection() {
           />
           <figure className="relative overflow-hidden rounded-2xl border border-blue-100 bg-white shadow-[0_28px_70px_-30px_rgba(16,37,77,0.3)]">
             <img
-              alt="HOPE mobile app concept showing role selection, transfer coordination and a hospital dashboard"
+              alt="Illustrative HOPE app concept showing public, hospital and dispatch experiences"
               className="h-auto w-full"
               height="853"
               src={hopeMobileAppSample}
@@ -58,10 +58,10 @@ export default function HeroSection() {
               </span>
               <span>
                 <strong className="block text-[11px] font-bold text-hope-navy">
-                  Designed around people
+                  Early product concept
                 </strong>
-                <small className="mt-0.5 block text-[10px] text-slate-500">
-                  One platform, connected care teams
+                <small className="mt-0.5 block text-[10px] text-slate-600">
+                Illustrative design · not a live service
                 </small>
               </span>
             </figcaption>
@@ -78,9 +78,9 @@ export default function HeroSection() {
       </Container>
 
       <Container className="flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-slate-100 py-4 text-[9px] font-semibold tracking-wide text-slate-500 sm:text-[10px]">
-        <span className="font-bold tracking-[0.12em] text-hope-navy">LAGOS PILOT</span>
+        <span className="font-bold tracking-[0.12em] text-hope-navy">PLANNED PILOT</span>
         <span aria-hidden="true" className="hidden h-px w-9 bg-blue-200 sm:block" />
-        <span>Public requests</span>
+        <span>Public experience</span>
         <span className="text-hope-red">·</span>
         <span>Hospital transfers</span>
         <span className="text-hope-red">·</span>

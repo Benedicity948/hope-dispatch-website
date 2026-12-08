@@ -86,7 +86,7 @@ export function Brand({ inverse = false }: { inverse?: boolean }) {
     <a
       aria-label="HOPE Dispatch Services home"
       className="inline-flex items-center gap-2"
-      href="#top"
+      href="./index.html#top"
     >
       <img
         alt=""

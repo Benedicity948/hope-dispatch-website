@@ -9,14 +9,14 @@ export default function HospitalWorkspaceSection() {
     >
       <Container className="grid items-center gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
         <div>
-          <Eyebrow>A workspace for each hospital branch</Eyebrow>
-          <h2 className="font-display text-3xl font-bold leading-tight tracking-[-0.05em] text-hope-navy sm:text-4xl">
+          <Eyebrow>Designed for each hospital branch</Eyebrow>
+          <h2 className="font-display text-3xl font-bold leading-tight tracking-tighter text-hope-navy sm:text-4xl">
             Care continues across shifts.
           </h2>
           <p className="mt-4 text-sm leading-7 text-hope-muted">
-            The on-duty charge nurse is the primary contact. When the shift changes,
-            the next authorized nurse signs in with their own account and picks up the
-            same transfer updates and handover notes.
+            In the planned workflow, the on-duty charge nurse is the primary contact.
+            At shift change, the next authorized nurse signs in with their own account
+            and picks up the same transfer updates and handover notes.
           </p>
           <ul className="mt-6 grid gap-3.5">
             {hospitalBenefits.map((benefit) => (
@@ -24,7 +24,7 @@ export default function HospitalWorkspaceSection() {
                 className="flex items-start gap-3 text-xs leading-5 text-slate-600"
                 key={benefit}
               >
-                <span className="mt-0.5 grid h-[18px] w-[18px] shrink-0 place-items-center rounded-full bg-emerald-100 text-hope-green">
+                <span className="mt-0.5 grid h-4.5 w-4.5 shrink-0 place-items-center rounded-full bg-emerald-100 text-hope-green">
                   <Icon className="h-3 w-3" name="check" />
                 </span>
                 {benefit}
@@ -46,7 +46,7 @@ export default function HospitalWorkspaceSection() {
               TRANSFER WORKSPACE
             </span>
             <span className="rounded-md bg-blue-50 px-2 py-1 text-[8px] font-bold tracking-wider text-hope-blue">
-              WORKFLOW PREVIEW
+              CONCEPT ONLY
             </span>
           </div>
           <div className="flex items-center gap-3 px-5 py-5 sm:px-6">
@@ -65,7 +65,7 @@ export default function HospitalWorkspaceSection() {
           <ol className="mx-5 border-y border-slate-100 py-2 sm:mx-6">
             {transferEvents.map((event) => (
               <li
-                className="flex min-h-[62px] items-center gap-3"
+                className="flex min-h-15.5 items-center gap-3"
                 key={event.title}
               >
                 <span
@@ -87,7 +87,7 @@ export default function HospitalWorkspaceSection() {
                 </span>
                 <span
                   className={`rounded px-2 py-1 text-[9px] ${
-                    event.complete ? "text-slate-400" : "bg-amber-50 text-amber-700"
+                    event.complete ? "text-slate-600" : "bg-amber-50 text-amber-800"
                   }`}
                 >
                   {event.status}
@@ -112,7 +112,7 @@ export default function HospitalWorkspaceSection() {
                 </span>
               ))}
             </span>
-            Updates attributed to each staff member
+            Illustrative flow · no live patient data
           </div>
         </div>
       </Container>

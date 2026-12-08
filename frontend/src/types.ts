@@ -11,6 +11,19 @@ export interface Audience {
   link: string;
 }
 
+export interface AudienceDetail {
+  slug: "public" | "hospitals" | "ambulance-teams";
+  label: string;
+  eyebrow: string;
+  title: string;
+  intro: string;
+  problemTitle: string;
+  problemDescription: string;
+  solutionTitle: string;
+  solutionDescription: string;
+  solutionPoints: string[];
+}
+
 export interface WorkflowStage {
   number: string;
   title: string;

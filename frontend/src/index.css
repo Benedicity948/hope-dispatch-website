@@ -18,13 +18,17 @@ html {
 }
 
 body {
-  min-width: 320px;
   margin: 0;
   background: #fff;
   color: #1d2c47;
   font-family: var(--font-sans);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
+}
+
+:focus-visible {
+  outline: 3px solid #1768e8;
+  outline-offset: 3px;
 }
 
 ::selection {

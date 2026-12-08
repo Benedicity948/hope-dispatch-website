@@ -1,4 +1,5 @@
 import { ButtonLink, Container, Eyebrow } from "../components/ui";
+import { pilotStatus } from "../data/landing";
 
 export default function PilotSection() {
   return (
@@ -9,20 +10,20 @@ export default function PilotSection() {
           className="pointer-events-none absolute -right-20 -top-32 h-[440px] w-[340px] rotate-[-30deg] rounded-[50%] border border-white/10"
         />
         <div className="relative z-10 max-w-xl">
-          <Eyebrow light>HOPE Dispatch Services</Eyebrow>
+          <Eyebrow light>{pilotStatus.label}</Eyebrow>
           <h2 className="font-display text-3xl font-bold leading-tight tracking-[-0.05em] text-white sm:text-4xl">
             Better transfers.
             <br />
             <span className="text-blue-200">Brighter outcomes.</span>
           </h2>
           <p className="mt-3 max-w-md text-xs leading-6 text-blue-100/85">
-            A shared dispatch platform, shaped around the people coordinating care
-            across Lagos.
+            HOPE is being developed as a coordinated platform for public requests,
+            hospital transfers, dispatch and ambulance crews. {pilotStatus.notice}
           </p>
         </div>
         <div className="relative z-10">
-          <ButtonLink href="#top" variant="light">
-            Back to the beginning
+          <ButtonLink href="#workflow" variant="light">
+            See the planned workflow
           </ButtonLink>
         </div>
       </Container>

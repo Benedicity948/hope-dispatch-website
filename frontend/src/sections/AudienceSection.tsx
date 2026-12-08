@@ -8,7 +8,7 @@ export default function AudienceSection() {
       <Container>
         <SectionIntro
           centered
-          description="Separate experiences for each role. A shared, up-to-date view of the transfer for everyone involved."
+          description="HOPE is being designed with separate experiences for each role and a shared view of the transfer for authorized teams."
           eyebrow="One dispatch platform"
           title="Every team has a part to play."
         />

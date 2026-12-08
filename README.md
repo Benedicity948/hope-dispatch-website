@@ -29,6 +29,8 @@ The API runs at `http://localhost:3001`; the frontend proxies `/api` requests to
 ## Structure
 
 - `frontend/` contains the Vite, React, TypeScript, and Tailwind website.
+- `frontend/index.html` is the homepage; `public.html`, `hospitals.html` and `ambulance-teams.html` are audience detail pages.
+- `frontend/src/pages/AudienceDetailPage.tsx` provides the shared detail-page layout, with audience-specific copy in `frontend/src/data/audienceDetails.ts`.
 - `backend/` contains the Express and TypeScript API.
 
 The backend is an API foundation only: persistence, authentication, hospital workspaces, dispatch workflows, and audit history have not been implemented yet.

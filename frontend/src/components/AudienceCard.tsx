@@ -32,7 +32,7 @@ export default function AudienceCard({
         className="mt-5 inline-flex items-center gap-2 text-[11px] font-bold text-hope-navy transition group-hover:text-hope-blue"
         href={audience.link}
       >
-        Learn more <span className="text-base text-hope-blue">→</span>
+        Learn more <span aria-hidden="true" className="text-base text-hope-blue">→</span>
       </a>
     </article>
   );

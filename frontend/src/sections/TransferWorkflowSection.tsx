@@ -7,7 +7,8 @@ export default function TransferWorkflowSection() {
     <section className="py-20 sm:py-24" id="workflow">
       <Container>
         <SectionIntro
-          eyebrow="One coordinated journey"
+          description="This is a concept for the Lagos pilot, not a live transfer service."
+          eyebrow="Planned workflow"
           title="From the first request to a safe handover."
         />
         <div className="grid gap-8 md:grid-cols-3 md:gap-10">
@@ -16,7 +17,7 @@ export default function TransferWorkflowSection() {
               className="grid grid-cols-[34px_1fr] gap-x-3"
               key={stage.number}
             >
-              <span className="pt-1 text-[11px] font-extrabold tracking-widest text-blue-300">
+              <span className="pt-1 text-[11px] font-extrabold tracking-widest text-hope-blue">
                 {stage.number}
               </span>
               <WorkflowIllustration type={stage.visual} />

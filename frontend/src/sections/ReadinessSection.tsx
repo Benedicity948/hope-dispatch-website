@@ -9,13 +9,13 @@ export default function ReadinessSection() {
     >
       <Container className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
         <div>
-          <Eyebrow>Cooldown and return to service</Eyebrow>
+          <Eyebrow>Planned cooldown and return to service</Eyebrow>
           <h2 className="font-display text-3xl font-bold leading-tight tracking-[-0.05em] text-hope-navy sm:text-4xl">
             Ready means ready.
           </h2>
           <p className="mt-4 max-w-md text-sm leading-7 text-hope-muted">
-            A completed handover does not immediately make a vehicle available. The
-            crew completes turnaround and confirms readiness first.
+            In the proposed workflow, a completed handover does not immediately make
+            a vehicle available. Turnaround and crew-confirmed readiness come first.
           </p>
         </div>
         <ol className="grid gap-5">
