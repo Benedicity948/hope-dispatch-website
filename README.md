@@ -1,6 +1,6 @@
-# HOPE Dispatch Services website
+# HOPE Dispatch Services
 
-The public-facing HOPE Dispatch Services landing page for the Lagos pilot.
+The HOPE Dispatch Services platform, organized as a frontend and backend workspace.
 
 ## Getting started
 
@@ -9,15 +9,26 @@ npm install
 npm run dev
 ```
 
+The public website runs at `http://localhost:5173`. Start the API in a second terminal:
+
+```sh
+npm run dev:backend
+```
+
+The API runs at `http://localhost:3001`; the frontend proxies `/api` requests to it. Check `http://localhost:5173/api/health` to verify the local connection.
+
 ## Scripts
 
-- `npm run typecheck` checks the TypeScript source.
-- `npm run build` type-checks and creates the production site in `dist/`.
-- `npm run preview` serves the production build locally.
+- `npm run dev` starts the frontend.
+- `npm run dev:backend` starts the API with watch mode.
+- `npm run typecheck` checks both workspaces.
+- `npm run build` type-checks and builds both workspaces.
+- `npm run preview` serves the production frontend build locally.
+- `npm run start:backend` starts the built API.
 
 ## Structure
 
-- `src/sections/` contains the independently composed landing-page sections.
-- `src/components/` contains shared UI and layout components.
-- `src/data/landing.ts` contains the page copy and presentation data.
-- `assets/` contains the prepared HOPE logo mark and mobile-app hero sample.
+- `frontend/` contains the Vite, React, TypeScript, and Tailwind website.
+- `backend/` contains the Express and TypeScript API.
+
+The backend is an API foundation only: persistence, authentication, hospital workspaces, dispatch workflows, and audit history have not been implemented yet.

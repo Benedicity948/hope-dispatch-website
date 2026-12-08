@@ -1,24 +1,17 @@
 {
-  "name": "hope-dispatch-site",
+  "name": "hope-dispatch-platform",
   "private": true,
-  "type": "module",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
   "scripts": {
-    "dev": "vite",
-    "build": "npm run typecheck && vite build",
-    "preview": "vite preview",
-    "typecheck": "tsc --noEmit"
-  },
-  "dependencies": {
-    "react": "^19.3.1",
-    "react-dom": "^19.3.1"
-  },
-  "devDependencies": {
-    "@tailwindcss/vite": "^4.3.5",
-    "@types/react": "^19.3.3",
-    "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.3.1",
-    "tailwindcss": "^4.3.5",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.2"
+    "dev": "npm run dev --workspace @hope/frontend",
+    "dev:frontend": "npm run dev --workspace @hope/frontend",
+    "dev:backend": "npm run dev --workspace @hope/backend",
+    "build": "npm run build --workspace @hope/frontend && npm run build --workspace @hope/backend",
+    "typecheck": "npm run typecheck --workspace @hope/frontend && npm run typecheck --workspace @hope/backend",
+    "preview": "npm run preview --workspace @hope/frontend",
+    "start:backend": "npm run start --workspace @hope/backend"
   }
 }

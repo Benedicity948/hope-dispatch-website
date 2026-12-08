@@ -2,5 +2,8 @@ node_modules/
 dist/
 .vite/
 *.local
+/backend/.env
+/backend/.env.*
+!/backend/.env.example
 /HOPE_Engineering_Implementation_Spec*.docx
 /WhatsApp Image *.jpeg
